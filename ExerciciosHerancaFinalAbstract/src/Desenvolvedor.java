@@ -2,6 +2,7 @@ public class Desenvolvedor extends Funcionario {
 
     private boolean certificacaoTecnica;
 
+
     public Desenvolvedor(String nome, int matricula, double salarioBase, boolean certificacaoTecnica) {
         super(nome, matricula, salarioBase);
         this.certificacaoTecnica = certificacaoTecnica;

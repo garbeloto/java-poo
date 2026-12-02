@@ -11,7 +11,6 @@ public class Veiculo {
         this.ano = ano;
     }
 
-    
     public void exibirDados(){
         System.out.println("Marca Veiculo: "+ marca);
         System.out.println("Modelo: "+ modelo);
